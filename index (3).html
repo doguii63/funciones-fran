@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funciones · Campus de estudio para el final — Matemática I (Agronomía)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Barra de progreso de lectura -->
+<div id="progress"></div>
+
+<!-- ================= NAV ================= -->
+<nav id="nav">
+  <div class="nav-brand">ƒ(x) · Funciones</div>
+  <button id="nav-toggle" aria-label="Abrir menú">☰</button>
+  <ul id="nav-menu">
+    <li><a href="#concepto">1 · Concepto</a></li>
+    <li><a href="#dominio">2 · Dominio e imagen</a></li>
+    <li><a href="#trozos">3 · A trozos</a></li>
+    <li><a href="#algebra">4 · Álgebra y composición</a></li>
+    <li><a href="#propiedades">5 · Iny/Sobre/Bi</a></li>
+    <li><a href="#inversa">6 · Inversa</a></li>
+    <li><a href="#tipos">7 · Tipos</a></li>
+    <li><a href="#actividades" class="nav-cta">8 · Actividades</a></li>
+  </ul>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header id="inicio" class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">Matemática I · Ingeniería Agronómica · UNLPam</span>
+    <h1>Unidad 4 · <span class="grad">FUNCIONES</span></h1>
+    <p class="hero-sub">Campus interactivo para preparar el final: teoría de los PDFs de la cátedra, múltiples definiciones, ejemplos resueltos y <b>gráficos interactivos</b> en cada sección. El recorrido va de lo <b>más simple a lo más complejo</b>: bajá sección por sección.</p>
+    <div class="hero-tags">
+      <span class="chip">Concepto</span><span class="chip">Dominio</span><span class="chip">Composición</span>
+      <span class="chip">Inyectiva · Biyectiva</span><span class="chip">Inversa</span>
+      <span class="chip">Lineal · Cuadrática · Racional</span><span class="chip">Exponencial · Logarítmica · Logística</span>
+    </div>
+    <a class="btn-primary" href="#concepto">Empezar a estudiar ↓</a>
+    <a class="btn-ghost" href="#actividades">Ir directo a las actividades</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================================================
+     SECCIÓN 1 · CONCEPTO DE FUNCIÓN
+============================================================ -->
+<section id="concepto" class="sec">
+  <div class="sec-head">
+    <span class="nivel n1">Nivel 1</span>
+    <h2>1 · ¿Qué es una función?</h2>
+    <p class="fuente">Fuente: «4.1 FUNCIONES definiciones generales.pdf» · «CLASE UNIDAD 4.1»</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>📖 Tres formas de definirla</h3>
+      <div class="def">
+        <p class="def-tag">Definición formal (la de la cátedra)</p>
+        <p>Una función de <b>A</b> en <b>B</b> es una relación que asocia a cada elemento <b>x</b> del conjunto <b>A</b> <b>uno y solo un</b> elemento <b>y</b> del conjunto <b>B</b>, llamado su <b>imagen</b>. En símbolos: <code>f : A → B</code>.</p>
+      </div>
+      <div class="def">
+        <p class="def-tag">Definición intuitiva («máquina»)</p>
+        <p>Una función es una <b>máquina</b>: le entra un valor <i>x</i>, la procesa según una regla <i>f</i>, y sale <b>un único</b> valor <i>f(x)</i>. A la misma entrada le corresponde siempre la misma salida.</p>
+      </div>
+      <div class="def">
+        <p class="def-tag">Definición por pares ordenados</p>
+        <p>Una función es un conjunto de pares ordenados <code>(x, y)</code> en el que <b>no hay dos pares distintos con la misma primera componente</b>. El <b>dominio</b> es el conjunto de las primeras componentes; la <b>imagen</b>, el conjunto de las segundas.</p>
+      </div>
+      <div class="note">
+        <p><b>Variables:</b> <i>x ∈ A</i> es la <b>variable independiente</b>; <i>y ∈ B</i> es la <b>variable dependiente</b>. Las funciones se nombran con letras minúsculas: f, g, h… Cuando dominio y codominio son conjuntos de números reales se hablan de <b>funciones reales</b> (de variable real).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>✅ Las dos condiciones para QUE SEA función</h3>
+      <ol class="big-list">
+        <li><b>Todos</b> los elementos de A deben estar relacionados con (al menos) un elemento de B.</li>
+        <li>Un elemento de A <b>no puede</b> relacionarse con dos o más elementos <b>diferentes</b> de B.</li>
+      </ol>
+      <div class="note warn">
+        <p><b>Prueba de la recta vertical (gráfica):</b> una relación es función si cualquier recta <b>paralela al eje y</b> que corta su gráfica, lo hace <b>en un solo punto</b>.</p>
+      </div>
+      <div class="svg-duo">
+        <figure>
+          <svg viewBox="0 0 220 190" class="sagital">
+            <ellipse cx="60" cy="95" rx="45" ry="75" class="setA"/>
+            <ellipse cx="165" cy="95" rx="42" ry="75" class="setB"/>
+            <text x="38" y="18" class="lbl">A (Dom)</text><text x="146" y="18" class="lbl">B (Cod)</text>
+            <text x="48" y="48" class="num">1</text><text x="48" y="93" class="num">2</text><text x="48" y="138" class="num">3</text>
+            <text x="153" y="48" class="num">a</text><text x="153" y="93" class="num">b</text><text x="153" y="138" class="num">c</text><text x="153" y="163" class="num">d</text>
+            <line x1="60" y1="44" x2="149" y2="44" class="arrow"/><line x1="60" y1="89" x2="149" y2="89" class="arrow"/><line x1="60" y1="134" x2="149" y2="134" class="arrow"/>
+          </svg>
+          <figcaption class="ok">✔ ES función: cada x tiene una única imagen (d ∈ B no recibe flecha: Im f = {a,b,c} ⊂ B).</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 220 190" class="sagital">
+            <ellipse cx="60" cy="95" rx="45" ry="75" class="setA"/>
+            <ellipse cx="165" cy="95" rx="42" ry="75" class="setB"/>
+            <text x="38" y="18" class="lbl">A (Dom)</text><text x="146" y="18" class="lbl">B (Cod)</text>
+            <text x="48" y="48" class="num">1</text><text x="48" y="93" class="num">2</text><text x="48" y="138" class="num">3</text>
+            <text x="153" y="48" class="num">a</text><text x="153" y="93" class="num">b</text><text x="153" y="138" class="num">c</text>
+            <line x1="60" y1="44" x2="149" y2="44" class="arrow"/><line x1="60" y1="89" x2="149" y2="44" class="arrow2"/><line x1="60" y1="89" x2="149" y2="134" class="arrow"/>
+          </svg>
+          <figcaption class="bad">✘ NO es función: el 2 se relaciona con dos imágenes distintas (a y c).</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>🧩 Dominio, Codominio e Imagen</h3>
+      <div class="keyrow">
+        <div class="keybox kb-blue"><b>Dominio</b><br>Conjunto de todos los valores <b>admisibles de x</b> (las primeras componentes de los pares). Se escribe <code>Dom f</code>.</div>
+        <div class="keybox kb-green"><b>Codominio</b><br>Conjunto de llegada <b>B</b>: todos los valores <i>posibles</i> de y.</div>
+        <div class="keybox kb-orange"><b>Imagen (rango)</b><br>Conjunto de valores de y que la función <b>toma efectivamente</b>: <code>Im f = Ran f</code>. Siempre <code>Im f ⊆ Cod f</code>.</div>
+      </div>
+      <p><b>Cómo hallarlos:</b> para el dominio, despejá <i>y</i> y buscá las <b>restricciones de x</b>; para la imagen, despejá <i>x</i> y buscá las restricciones de y. En el plano, el dominio «vive» en el eje x y la imagen en el eje y.</p>
+      <div class="ejemplo">
+        <p class="ej-t">Ejemplo (del PDF): y = 3x + 1</p>
+        <p>Cualquier real x admite «multiplicar por 3 y sumar 1»: no hay restricciones → <code>Dom f = ℝ</code>. En la gráfica (una recta), los valores de y recorren todos los reales → <code>Im f = ℝ</code>.</p>
+      </div>
+      <div class="ejemplo">
+        <p class="ej-t">Ejemplo (del PDF): y = 2x² + 8x + 3</p>
+        <p>Es cuadrática (parábola). <code>Dom = ℝ</code>. La gráfica tiene un <b>mínimo</b> en el punto <code>(−2 ; −5)</code>, entonces la imagen toma valores mayores que −5: <code>Im f = [−5 ; +∞)</code>. ¡Por eso usamos corchetes!</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🔢 Las 4 representaciones de una función</h3>
+      <div class="rep">
+        <p><b>1) Diagrama sagital:</b> dos conjuntos (diagramas de Venn) unidos con flechas. <i>Ventaja:</i> se ve rápido la imagen de cada elemento. <i>Desventaja:</i> no sirve para conjuntos infinitos.</p>
+        <p class="mini-res">Del diagrama de la izquierda: Dom f = {1,2,3,4} · Im f = {a,b,c,d} · f(3)=b · f(4)=d.</p>
+      </div>
+      <div class="rep">
+        <p><b>2) Tabla:</b> primera columna el dominio, segunda la imagen. Ejemplo del PDF — lluvia promedio mensual en Córdoba (2006), f(x) = lluvia caída en el mes x:</p>
+        <table class="tabla">
+          <tr><th>Mes (x)</th><th>ene</th><th>feb</th><th>mar</th><th>abr</th><th>may</th><th>jun</th><th>jul</th><th>ago</th><th>sep</th><th>oct</th><th>nov</th><th>dic</th></tr>
+          <tr><td>mm (y)</td><td>134,9</td><td>117,4</td><td>122,6</td><td>81,1</td><td>20,4</td><td>17,4</td><td>10,8</td><td>25,5</td><td>25,9</td><td>78,2</td><td>146,6</td><td>167,9</td></tr>
+        </table>
+        <p class="mini-res">f(abril)=81,08 · f(septiembre)=25,85 · máxima lluvia: diciembre · mínima: julio.</p>
+      </div>
+      <div class="rep">
+        <p><b>3) Gráfico cartesiano:</b> en el eje x (abscisas) la variable independiente; en el eje y (ordenadas) la dependiente. Cada punto es un <b>par ordenado</b> (x, f(x)) — ¡importa el orden!</p>
+        <p class="mini-res">Ejemplo del PDF: presión de vapor del agua. f(x) = presión (kPa) a x °C, con Dom f = Im f = [0;+∞). f(0)=0, f(100)=100 kPa (¡ebullición!), la presión crece con la temperatura, y a 37 °C (temperatura corporal) vale ≈ 4 kPa.</p>
+      </div>
+      <div class="rep">
+        <p><b>4) Fórmula:</b> permite calcular imágenes y «ir para atrás». Con <code>f(x) = ½x</code>: f(3)=1,5; f(6000)=3000; y si f(x)=560.000, entonces x = 1.120.000.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 2 · DOMINIO, IMAGEN Y RESTRICCIONES
+============================================================ -->
+<section id="dominio" class="sec alt">
+  <div class="sec-head">
+    <span class="nivel n2">Nivel 2</span>
+    <h2>2 · Dominio con restricciones · Intersecciones con los ejes</h2>
+    <p class="fuente">Fuente: «4.1 FUNCIONES definiciones generales.pdf» · «CLASE UNIDAD 4.1»</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>🚧 Las 3 reglas de restricción (¡memorizálas!)</h3>
+      <p>Para hallar el dominio de una función f : ℝ → ℝ se debe verificar que:</p>
+      <div class="rule"><span class="rule-n">1</span><div><b>Denominador:</b> si <code>f(x) = P(x)/Q(x)</code> entonces <code>Q(x) ≠ 0</code>. <span class="why">→ el denominador de una expresión racional no puede ser cero.</span></div></div>
+      <div class="rule"><span class="rule-n">2</span><div><b>Raíz de índice par:</b> si <code>f(x) = ²·ⁿ√P(x)</code> (n ∈ ℕ) entonces <code>P(x) ≥ 0</code>. <span class="why">→ el radicando no puede ser negativo.</span></div></div>
+      <div class="rule"><span class="rule-n">3</span><div><b>Logaritmo:</b> si <code>f(x) = log P(x)</code> entonces <code>P(x) &gt; 0</code>. <span class="why">→ los logaritmos solo están definidos para cantidades positivas.</span></div></div>
+    </div>
+
+    <div class="card">
+      <h3>✏️ Los 3 ejemplos del PDF, resueltos paso a paso</h3>
+      <div class="ejemplo">
+        <p class="ej-t">a) f(x) = 1/(x − 2) — regla 1</p>
+        <p>Planteo el denominador distinto de cero: <code>x − 2 ≠ 0 → x ≠ 2</code>.<br>Por lo tanto <code>Dom f = ℝ − {2}</code>.</p>
+      </div>
+      <div class="ejemplo">
+        <p class="ej-t">b) h(x) = √(3x + 2) — regla 2</p>
+        <p>El radicando no debe ser negativo: <code>3x + 2 ≥ 0 → 3x ≥ −2 → x ≥ −2/3</code>.<br>Por lo tanto <code>Dom h = [−2/3 ; +∞)</code>.</p>
+      </div>
+      <div class="ejemplo">
+        <p class="ej-t">c) g(x) = log(x − 5) — regla 3</p>
+        <p>El argumento debe ser positivo: <code>x − 5 &gt; 0 → x &gt; 5</code>.<br>Por lo tanto <code>Dom g = (5 ; +∞)</code>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card full">
+    <h3>📊 Gráfico interactivo: mirá la restricción en acción</h3>
+    <p class="hint">Mové el deslizador <b>h</b> y observá cómo la asíntota vertical x = h «agujerea» el dominio: la curva de f(x) = 1/(x−h) nunca toca esa recta.</p>
+    <div class="graph-wrap">
+      <canvas id="g-rac" class="gcanvas"></canvas>
+      <div class="ctls">
+        <div class="ctl"><label>h = <span id="lb-h">2</span></label><input type="range" id="sl-h" min="-4" max="4" step="0.5" value="2" data-dec="1"></div>
+      </div>
+      <div class="legend"><span class="lg" style="--c:#6366f1">f(x) = 1/(x−h)</span><span class="lg dash" style="--c:#ef4444">asíntota vertical x = h</span><span class="lg dash" style="--c:#10b981">asíntota horizontal y = 0</span></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>✂️ Intersección con el eje x: raíces o ceros</h3>
+      <p>Estudiar dónde la gráfica corta al eje x es resolver <code>f(x) = 0</code>: son los valores del dominio que <b>anulan</b> la función, llamados <b>raíces o ceros</b>. Una función puede tener <b>más de una raíz</b>; en esos puntos la coordenada y vale cero.</p>
+      <div class="note"><p><b>Otra forma de decirlo:</b> las raíces son las soluciones de la ecuación «función = 0»; gráficamente son los puntos donde la curva «toca el piso».</p></div>
+    </div>
+    <div class="card">
+      <h3>🧷 Intersección con el eje y: ordenada al origen</h3>
+      <p>Es el punto donde la gráfica corta al eje de las ordenadas. Se obtiene evaluando <code>f(0)</code>. <b>Cada función tiene una sola</b> ordenada al origen (¡si cortara dos veces al eje y fallaría la prueba de la recta vertical!). En ese punto la coordenada x vale cero.</p>
+      <div class="mini-res">En y = 3x + 1 la ordenada al origen es (0 ; 1). En y = 2x²+8x+3 es (0 ; 3): el coeficiente c de la cuadrática SIEMPRE es la ordenada al origen.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 3 · FUNCIONES A TROZOS
+============================================================ -->
+<section id="trozos" class="sec">
+  <div class="sec-head">
+    <span class="nivel n3">Nivel 3</span>
+    <h2>3 · Funciones definidas a trozos</h2>
+    <p class="fuente">Fuente: «4.1 FUNCIONES definiciones generales.pdf»</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>📘 Definiciones</h3>
+      <div class="def"><p class="def-tag">Definición del PDF</p><p>Una función formada por la <b>unión de dos o más funciones</b>, cada una definida en <b>intervalos disjuntos</b> (Iᵢ ∩ Iⱼ = ∅ si i ≠ j), recibe el nombre de <b>función segmentada o a trozos</b>.</p></div>
+      <div class="def"><p class="def-tag">Otra forma de decirlo</p><p>Presenta <b>distintas expresiones algebraicas según el intervalo</b> de x en que nos encontremos. La gráfica es la unión de las partes gᵢ(x), y el <b>dominio y el rango de g son la unión</b> de los dominios y rangos de cada parte.</p></div>
+      <p class="mini-res">Otras funciones que se estudian aparte por su trazo «no continuo»: valor absoluto, parte entera, etc.</p>
+    </div>
+    <div class="card">
+      <h3>✏️ Ejemplo resuelto (el del PDF)</h3>
+      <p class="formula-box">f(x) = { x² &nbsp;si x ≤ 1 &nbsp;&nbsp;|&nbsp;&nbsp; 1 − x &nbsp;si x &gt; 1</p>
+      <p><b>Paso 1.</b> Identifico los intervalos: (−∞ ; 1] y (1 ; +∞).</p>
+      <p><b>Paso 2.</b> Tabla para x ≤ 1 con f(x)=x² (parte de parábola):</p>
+      <table class="tabla small"><tr><th>x</th><th>1</th><th>0</th><th>−1</th><th>−2</th></tr><tr><td>y</td><td>1</td><td>0</td><td>1</td><td>4</td></tr></table>
+      <p><b>Paso 3.</b> Tabla para x &gt; 1 con f(x)=1−x (recta):</p>
+      <table class="tabla small"><tr><th>x</th><th>1,5</th><th>2</th><th>3</th><th>4</th></tr><tr><td>y</td><td>−0,5</td><td>−1</td><td>−2</td><td>−3</td></tr></table>
+      <p><b>Paso 4.</b> Grafico cuidando que el valor 1 pertenece al <b>primer</b> intervalo (punto lleno en (1,1), hueco en (1,0)).</p>
+      <p class="mini-res">Conclusión: <b>Dom f = ℝ</b> y <b>Im f = ℝ</b>.</p>
+    </div>
+  </div>
+
+  <div class="card full">
+    <h3>📊 Gráfico del ejemplo</h3>
+    <div class="graph-wrap"><canvas id="g-piezas" class="gcanvas"></canvas>
+    <div class="legend"><span class="lg" style="--c:#6366f1">y = x² para x ≤ 1</span><span class="lg" style="--c:#f59e0b">y = 1 − x para x &gt; 1</span></div></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 4 · ÁLGEBRA Y COMPOSICIÓN
+============================================================ -->
+<section id="algebra" class="sec alt">
+  <div class="sec-head">
+    <span class="nivel n4">Nivel 4</span>
+    <h2>4 · Álgebra de funciones y Composición</h2>
+    <p class="fuente">Fuente: «4.1 FUNCIONES definiciones generales.pdf» · «CLASE UNIDAD 4.1»</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>➕➖✖️➗ Operaciones entre funciones</h3>
+      <p>Sean f y g funciones con dominios A y B respectivamente. Se definen:</p>
+      <table class="tabla ops">
+        <tr><th>Operación</th><th>Definición</th><th>Dominio</th></tr>
+        <tr><td>Suma</td><td>(f+g)(x) = f(x) + g(x)</td><td rowspan="3">Dom(f±g) = Dom(f·g) = A ∩ B</td></tr>
+        <tr><td>Resta</td><td>(f−g)(x) = f(x) − g(x)</td></tr>
+        <tr><td>Producto</td><td>(f·g)(x) = f(x) · g(x)</td></tr>
+        <tr><td>Cociente</td><td>(f/g)(x) = f(x)/g(x)</td><td>A ∩ B, <b>con g(x) ≠ 0</b></td></tr>
+      </table>
+      <div class="note"><p><b>Cómo pensarlo:</b> las operaciones entre funciones se desarrollan igual que entre expresiones algebraicas, pero el dominio del resultado es la <b>intersección</b> de los dominios (y en el cociente hay que excluir además los ceros del denominador).</p></div>
+      <div class="ejemplo"><p class="ej-t">Ejemplo (CLASE 4.1)</p><p>Si g(x) = 3x+1 y f(x) = 2x, entonces (g∘f)(x) = g[f(x)] = g(2x) = 3·(2x)+1 = 6x+1, y (g∘f)(1) = 6·1+1 = <b>7</b>.</p></div>
+    </div>
+
+    <div class="card">
+      <h3>🔗 Composición de funciones</h3>
+      <div class="def"><p class="def-tag">Definición</p><p>Si f y g son dos funciones, se define la nueva función <code>f∘g</code> (se lee «f compuesto g») como:</p><p class="formula-box">(f∘g)(x) = f(g(x))</p><p>Su dominio es el conjunto de los x del dominio de g tales que <b>g(x) pertenece al dominio de f</b>.</p></div>
+      <div class="def"><p class="def-tag">Otra forma de decirlo</p><p>Es una «cadena de montaje»: primero actúa g (función interna) y sobre su resultado actúa f (función externa). <code>(g∘f)(x) = g(f(x))</code> significa aplicar primero f y después g.</p></div>
+      <div class="ejemplo">
+        <p class="ej-t">Ejemplo del PDF: f(x) = 3x+1 y g(x) = x²</p>
+        <p>(f∘g)(x) = f(x²) = <b>3x² + 1</b><br>(g∘f)(x) = g(3x+1) = <b>(3x+1)²</b></p>
+        <p class="mini-res">Como 3x²+1 ≠ (3x+1)², concluimos que <b>la composición NO es conmutativa</b>: el orden importa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 5 · INYECTIVA, SOBREYECTIVA, BIYECTIVA
+============================================================ -->
+<section id="propiedades" class="sec">
+  <div class="sec-head">
+    <span class="nivel n5">Nivel 5</span>
+    <h2>5 · Propiedades: inyectiva, sobreyectiva y biyectiva</h2>
+    <p class="fuente">Fuente: «4.1 FUNCIONES definiciones generales.pdf» · «CLASE UNIDAD 4.1»</p>
+  </div>
+
+  <p class="intro">Las funciones se pueden clasificar según cómo se relacionan los elementos del dominio con los del codominio: puede pasar que dos elementos distintos tengan la misma imagen, o que sobren elementos del codominio sin imagen.</p>
+
+  <div class="grid3">
+    <div class="card">
+      <h3>💉 Inyectiva (uno a uno)</h3>
+      <div class="def"><p class="def-tag">Definición</p><p>f : A → B es inyectiva si <b>no existen dos elementos distintos de A con una misma imagen</b>:</p><p class="formula-box">x₁ ≠ x₂ ⟹ f(x₁) ≠ f(x₂)</p></div>
+      <div class="def"><p class="def-tag">Con la recta horizontal</p><p>f es inyectiva <b>si y solo si</b> ninguna recta horizontal interseca su gráfica en más de un punto.</p></div>
+      <p class="mini-res">f(x) = 2x+1 es inyectiva. g(x) = x² <b>no</b> lo es: g(1) = 1 = g(−1). Pero si se restringe el dominio a [0;+∞), sí lo es. y = x³ es inyectiva.</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Sobreyectiva</h3>
+      <div class="def"><p class="def-tag">Definición</p><p>f : A → B es sobreyectiva cuando <b>la imagen es igual al codominio</b>: todos los elementos del conjunto de llegada son imagen de, por lo menos, un elemento del dominio.</p><p class="formula-box">∀ y ∈ B ∃ x ∈ A : y = f(x)</p></div>
+      <div class="def"><p class="def-tag">Cómo se verifica</p><p>Se explicita el codominio (en la cátedra, siempre ℝ) y se lo compara con el rango: sobreyectiva ⟺ Im f = ℝ.</p></div>
+      <p class="mini-res">f(x) = x²−1 con codominio ℝ <b>no</b> es sobreyectiva: Im f = [−1;+∞) ≠ ℝ.</p>
+    </div>
+    <div class="card">
+      <h3>🔁 Biyectiva</h3>
+      <div class="def"><p class="def-tag">Definición</p><p>f es biyectiva si es <b>inyectiva y sobreyectiva a la vez</b>: cada elemento de salida tiene una imagen distinta, y a cada elemento de llegada le corresponde un elemento de salida.</p></div>
+      <div class="def"><p class="def-tag">Otra forma de decirlo</p><p>Todos y cada uno de los elementos del conjunto de llegada es imagen <b>a lo sumo</b> de un elemento del conjunto de partida (emparejamiento perfecto, sin repetidos ni faltantes).</p></div>
+      <p class="mini-res">f(x) = x³−2: por la recta horizontal es inyectiva; su imagen es ℝ = codominio, luego sobreyectiva → <b>biyectiva</b>.</p>
+    </div>
+  </div>
+
+  <div class="card full">
+    <h3>📊 Prueba de la recta horizontal, en vivo</h3>
+    <p class="hint">Cambiá entre y = x² (no inyectiva: la recta horizontal y = 1,5 la corta en DOS puntos) y y = x³ (inyectiva: la corta en uno solo).</p>
+    <div class="graph-wrap">
+      <canvas id="g-inj" class="gcanvas"></canvas>
+      <div class="ctls row">
+        <button class="toggle on" id="btn-x2">y = x² (no inyectiva)</button>
+        <button class="toggle" id="btn-x3">y = x³ (inyectiva)</button>
+      </div>
+      <div class="legend"><span class="lg" style="--c:#6366f1">función</span><span class="lg dash" style="--c:#ef4444">recta horizontal y = 1,5</span><span class="lg" style="--c:#f59e0b">intersecciones</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 6 · FUNCIÓN INVERSA
+============================================================ -->
+<section id="inversa" class="sec alt">
+  <div class="sec-head">
+    <span class="nivel n6">Nivel 6</span>
+    <h2>6 · Función inversa f⁻¹</h2>
+    <p class="fuente">Fuente: «4.1 FUNCIONES definiciones generales.pdf» · «CLASE UNIDAD 4.1»</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>🔄 Definiciones y condición</h3>
+      <div class="def"><p class="def-tag">Definición del PDF</p><p>Si f es una <b>función inyectiva</b>, considerada como el conjunto de pares (x, y), entonces existe una función <code>f⁻¹</code>, llamada <b>inversa de f</b>, que es el conjunto de pares ordenados <code>(y, x)</code>, definida por:</p><p class="formula-box">x = f⁻¹(y) &nbsp;si y solo si&nbsp; y = f(x)</p><p>El <b>dominio de f⁻¹ es el codominio de f</b>, y el codominio de f⁻¹ es el dominio de f.</p></div>
+      <div class="def"><p class="def-tag">Otra forma (CLASE 4.1)</p><p>Si f : A → B es inyectiva, llamamos función inversa de f a f⁻¹ : B → A tal que: si f(x) = y entonces f⁻¹(y) = x.</p></div>
+      <div class="note"><p><b>¿Por qué exige inyectiva?</b> La condición de inyectividad asegura que f⁻¹(y) es <b>única</b> para cada valor de y (si dos x tuvieran la misma imagen, «volver para atrás» sería ambiguo).</p></div>
+      <div class="note warn"><p><b>¡Cuidado!</b> Hay que distinguir la <b>función inversa</b> f⁻¹(x) de la <b>inversa de una función</b> (el recíproco 1/f(x)). ¡No son lo mismo!</p></div>
+    </div>
+
+    <div class="card">
+      <h3>🛠️ Cálculo de la inversa (4 pasos) + ejemplo</h3>
+      <ol class="pasos">
+        <li>Escribir la ecuación de la función con x e y.</li>
+        <li><b>Despejar</b> la variable x en función de y.</li>
+        <li><b>Intercambiar</b> las variables.</li>
+        <li>Escribir y = f⁻¹(x).</li>
+      </ol>
+      <div class="ejemplo">
+        <p class="ej-t">Ejemplo del PDF: f(x) = 4x − 3</p>
+        <p>1°) y = 4x − 3 &nbsp;·&nbsp; 2°) despejo: (y+3)/4 = x → ¼y + ¾ = x &nbsp;·&nbsp; 3°) intercambio: ¼x + ¾ = y &nbsp;·&nbsp; 4°) <code>f⁻¹(x) = ¼x + ¾</code>.</p>
+        <p>f es lineal → pasa la recta horizontal en un solo punto → inyectiva → la inversa existe.</p>
+      </div>
+      <div class="note"><p><b>Propiedad gráfica clave:</b> la gráfica de una función y su inversa son siempre <b>simétricas respecto de la recta y = x</b> (la bisectriz del primer y tercer cuadrante).</p></div>
+    </div>
+  </div>
+
+  <div class="card full">
+    <h3>📊 Simetría respecto de y = x</h3>
+    <div class="graph-wrap"><canvas id="g-inv" class="gcanvas"></canvas>
+    <div class="legend"><span class="lg" style="--c:#6366f1">f(x) = 4x − 3</span><span class="lg" style="--c:#f59e0b">f⁻¹(x) = ¼x + ¾</span><span class="lg dash" style="--c:#94a3b8">eje de simetría y = x</span></div></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 7 · TIPOS DE FUNCIONES
+============================================================ -->
+<section id="tipos" class="sec">
+  <div class="sec-head">
+    <span class="nivel n7">Nivel 7</span>
+    <h2>7 · Tipos de funciones (de menor a mayor complejidad)</h2>
+    <p class="fuente">Fuente: «CLASE UNIDAD 4.2 Tipos de Funciones.pdf» · «Capítulo 4» · «Capítulo 6» · «4.6 Función logística.pdf»</p>
+  </div>
+
+  <!-- LINEAL -->
+  <div class="card full tipo">
+    <span class="tipo-tag t1">7.1 · Función lineal</span>
+    <div class="grid2">
+      <div>
+        <h3>Definición</h3>
+        <p class="formula-box">y = a·x + b</p>
+        <p>donde <b>a</b> es la <b>pendiente</b> de la recta (cuánto sube o baja y por cada unidad de x) y <b>b</b> es la <b>ordenada al origen</b> (el valor de y cuando x = 0). Es la función más simple: su gráfica es una recta, Dom = Im = ℝ.</p>
+        <div class="note"><p><b>Pendiente como porcentaje:</b> una pendiente del 3% significa que por cada 100 m en la horizontal se suben como máximo 3 m en la vertical (a = 0,03).</p></div>
+        <div class="ejemplo"><p class="ej-t">Ejemplo agronómico (CLASE 4.2)</p><p>Un campo es apto para la siembra si su pendiente no excede el 3%. El campo está a 25 m sobre el nivel del mar. Modelo que cumple la condición de aptitud: <code>y = 0,03·x + 25</code> (a = 3/100 = 0,03; b = 25).</p></div>
+      </div>
+      <div class="graph-wrap">
+        <canvas id="g-line" class="gcanvas"></canvas>
+        <div class="ctls row">
+          <div class="ctl"><label>a = <span id="lb-a">2</span></label><input type="range" id="sl-a" min="-3" max="3" step="0.5" value="2" data-dec="1"></div>
+          <div class="ctl"><label>b = <span id="lb-b">1</span></label><input type="range" id="sl-b" min="-5" max="5" step="1" value="1" data-dec="0"></div>
+        </div>
+        <div class="legend"><span class="lg" style="--c:#6366f1">y = a·x + b</span><span class="lg" style="--c:#f59e0b">ordenada al origen (0, b)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUADRATICA -->
+  <div class="card full tipo">
+    <span class="tipo-tag t2">7.2 · Función cuadrática</span>
+    <div class="grid2">
+      <div>
+        <h3>Definición y las 3 formas de expresarla</h3>
+        <div class="def"><p class="def-tag">Definición</p><p><code>f(x) = ax² + bx + c</code> con a, b, c reales y <b>a ≠ 0</b>, es una función cuadrática en su <b>forma polinómica</b>. Su gráfica es una curva llamada <b>parábola</b>, simétrica respecto de una recta vertical que pasa por el mínimo o máximo (el <b>eje de simetría</b>).</p></div>
+        <table class="tabla">
+          <tr><th>Forma</th><th>Expresión</th><th>Qué «veo» directo</th></tr>
+          <tr><td>Polinómica</td><td>f(x) = ax² + bx + c</td><td>a (concavidad), c = ordenada al origen; raíces y vértice se calculan</td></tr>
+          <tr><td>Canónica</td><td>f(x) = a(x − xᵥ)² + yᵥ</td><td>vértice V = (xᵥ ; yᵥ) y eje de simetría x = xᵥ</td></tr>
+          <tr><td>Factorizada</td><td>f(x) = a(x − x₁)(x − x₂)</td><td>raíces (ceros) x₁ y x₂</td></tr>
+        </table>
+        <div class="keyrow">
+          <div class="keybox kb-blue"><b>Concavidad</b><br>a &gt; 0: cóncava (ramas arriba, mínimo).<br>a &lt; 0: convexa (ramas abajo, máximo).</div>
+          <div class="keybox kb-green"><b>Raíces</b><br>Forma completa: fórmula resolvente (Bhaskara): x = (−b ± √(b²−4ac)) / 2a</div>
+          <div class="keybox kb-orange"><b>Vértice</b><br>xᵥ = punto medio entre las raíces, o xᵥ = −b/2a; luego yᵥ = f(xᵥ).</div>
+        </div>
+        <p class="mini-res"><b>Discriminante:</b> Δ = b² − 4ac (lo que está dentro del radical). Δ &gt; 0: dos soluciones; Δ = 0: una; Δ &lt; 0: ninguna real. Sirve para saber cuántas soluciones tiene un sistema mixto (recta ∩ parábola).</p>
+        <p class="mini-res"><b>Dominio e imagen:</b> Dom = ℝ siempre. Im = [yᵥ ; +∞) si a &gt; 0, o (−∞ ; yᵥ] si a &lt; 0 (¡por eso los corchetes!).</p>
+      </div>
+      <div class="graph-wrap">
+        <canvas id="g-quad" class="gcanvas"></canvas>
+        <div class="ctls row">
+          <div class="ctl"><label>a = <span id="lb-qa">1</span></label><input type="range" id="sl-qa" min="-2" max="2" step="0.25" value="1" data-dec="2"></div>
+          <div class="ctl"><label>b = <span id="lb-qb">0</span></label><input type="range" id="sl-qb" min="-6" max="6" step="0.5" value="0" data-dec="1"></div>
+          <div class="ctl"><label>c = <span id="lb-qc">-4</span></label><input type="range" id="sl-qc" min="-6" max="6" step="0.5" value="-4" data-dec="1"></div>
+        </div>
+        <div class="legend"><span class="lg" style="--c:#6366f1">parábola</span><span class="lg" style="--c:#f59e0b">vértice</span><span class="lg" style="--c:#10b981">raíces</span><span class="lg dash" style="--c:#94a3b8">eje de simetría</span></div>
+      </div>
+    </div>
+    <div class="ejemplos-fila">
+      <div class="ejemplo"><p class="ej-t">Ejemplo 1 (Cap. 4): f(x) = −2(x−1)(x−3), forma factorizada</p><p>a = −2 &lt; 0 → <b>convexa</b> (ramas abajo). Raíces: x₁ = 1, x₂ = 3. Vértice: xᵥ = (1+3)/2 = 2; f(2) = −2·(1)·(−1) = <b>2</b> → V = (2; 2). Ordenada al origen: f(0) = −2·(−1)·(−3) = <b>−6</b>. Im = (−∞; 2].</p></div>
+      <div class="ejemplo"><p class="ej-t">Ejemplo 2 (Cap. 4): pistola de señales — h(t) = −5t² + 80t</p><p>h = altura (m) del destello, t = tiempo (s). El destello se ve mientras h ≥ 195 m. Es una parábola convexa (a = −5): el proyectil sube, llega a la altura máxima y baja.</p></div>
+      <div class="ejemplo"><p class="ej-t">Ejemplo 3 (Cap. 4): construir la fórmula desde la gráfica</p><p>Parábola con vértice (1; 8) que pasa por (3; 0). Forma canónica: y = a(x−1)² + 8. Reemplazo el punto: 0 = a(3−1)² + 8 → 4a = −8 → a = −4. Ecuación: <code>y = −4(x−1)² + 8</code>.</p></div>
+      <div class="ejemplo"><p class="ej-t">Ejemplo 4 (Cap. 4): sistema mixto (recta + parábola)</p><p>y − 1 = 2x e y − 5 + x = x². Igualo despejando y: 2x+1 = x²−x+5 → −x²−3x+4 = 0 → x₁ = −4, x₂ = 1 (Δ = 25 &gt; 0, dos soluciones). Con y = 2x+1: S = {(−4; −7) ; (1; 3)}.</p></div>
+    </div>
+  </div>
+
+  <!-- RACIONAL -->
+  <div class="card full tipo">
+    <span class="tipo-tag t3">7.3 · Función racional</span>
+    <div class="grid2">
+      <div>
+        <h3>Definición</h3>
+        <div class="def"><p class="def-tag">Definición</p><p>Es un cociente de polinomios: <code>f(x) = P(x)/Q(x)</code>, con <b>Q(x) ≠ 0</b>. El dominio excluye los valores que anulan el denominador (regla 1 de la sección 2).</p></div>
+        <div class="def"><p class="def-tag">Otra forma de decirlo</p><p>Su gráfica es una <b>hipérbola</b> con <b>ramas separadas</b>: la curva se acerca a rectas llamadas <b>asíntotas</b> (vertical x = raíz de Q, horizontal y = 0 en el caso simple) sin tocarlas.</p></div>
+        <div class="ejemplo"><p class="ej-t">Ejemplo (PDF 4.1): f(x) = 1/(x−2)</p><p>Dom f = ℝ − {2}. Asíntota vertical x = 2, asíntota horizontal y = 0. Jugá con el gráfico interactivo de la <a href="#dominio">sección 2</a> para ver cómo cambia con h.</p></div>
+      </div>
+      <div class="graph-wrap"><canvas id="g-rac2" class="gcanvas"></canvas>
+      <div class="legend"><span class="lg" style="--c:#6366f1">f(x) = 1/(x−2)</span><span class="lg dash" style="--c:#ef4444">asíntota x = 2</span></div></div>
+    </div>
+  </div>
+
+  <!-- EXPONENCIAL -->
+  <div class="card full tipo">
+    <span class="tipo-tag t4">7.4 · Función exponencial</span>
+    <div class="grid2">
+      <div>
+        <h3>Definición, dominio e imagen</h3>
+        <div class="def"><p class="def-tag">Definición (Cap. 6)</p><p>La fórmula genérica es <code>f(x) = aˣ</code>, donde <b>a</b> se denomina <b>base</b>, con <b>a &gt; 0 y a ≠ 1</b>. La variable x está en el <b>exponente</b>.</p></div>
+        <div class="def"><p class="def-tag">Con parámetros</p><p><code>f(x) = k·aˣ</code>: k indica el <b>valor inicial</b> (k ≠ 0, sino la función sería idénticamente cero). <code>f(x) = k·aˣ + b</code>: b provoca un <b>desplazamiento vertical</b> (b &gt; 0 sube b lugares; b &lt; 0 baja), y la imagen pasa a ser (b ; +∞).</p></div>
+        <div class="keyrow">
+          <div class="keybox kb-blue"><b>Dominio</b><br>Dom f = ℝ (x es exponente y admite cualquier real)</div>
+          <div class="keybox kb-green"><b>Imagen</b><br>Im f = (0 ; +∞): nunca vale 0 ni negativos</div>
+          <div class="keybox kb-orange"><b>Asíntota</b><br>Horizontal en y = 0 (o y = b si hay desplazamiento)</div>
+        </div>
+        <div class="note"><p><b>¿Por qué la base debe cumplir a &gt; 0 y a ≠ 1?</b> Si a &lt; 0, las potencias de exponente par dan positivo y las de exponente impar negativo (función oscilante, y las potencias fraccionarias como (−2)^(1/2) no existen). Si a = 0 sería 0ˣ; si a = 1 sería la constante 1: ni crece ni decrece.</p></div>
+        <div class="note"><p><b>Crecimiento y porcentajes:</b> a indica si la función es creciente (a &gt; 1) o decreciente (0 &lt; a &lt; 1). Con un incremento p% : a = 1 + p/100; con una disminución p% : a = 1 − p/100. Ejemplos: impuestos +15% → 1,15; auto −5% → 0,95; sustancia −27% → 0,73.</p></div>
+        <p class="mini-res"><b>El número e</b> ≈ 2,71828… es irracional (como π) y tiene su propia tecla en la calculadora. f(x) = eˣ es creciente porque e &gt; 1.</p>
+        <div class="ejemplo"><p class="ej-t">Ejemplo 1 (Cap. 6): la Hidra</p><p>La Hidra tiene 1 cabeza; al cortarle una, nacen 2. C(d) = 2ᵈ: día 0 → 1 = 2⁰; día 3 → 8 = 2³; día 10 → 1024 = 2¹⁰.</p></div>
+        <div class="ejemplo"><p class="ej-t">Ejemplo 2 (Cap. 6): plazo fijo — Ana</p><p>Tasa anual 19,5%, capital inicial $5.000 (en miles): <code>D(t) = 5 · 1,195ᵗ</code>, con a = 1 + 0,195 y k = 5. Para saber cuándo tendrá $17.400 se resuelve la <b>ecuación exponencial</b> 5·1,195ᵗ = 17,4 aplicando logaritmo en ambos miembros (o la definición de logaritmo): t ≈ <b>7 años</b>.</p></div>
+      </div>
+      <div class="graph-wrap">
+        <canvas id="g-exp" class="gcanvas"></canvas>
+        <div class="ctls row">
+          <div class="ctl"><label>a = <span id="lb-ea">2</span></label><input type="range" id="sl-ea" min="0.5" max="3" step="0.1" value="2" data-dec="1"></div>
+          <div class="ctl"><label>k = <span id="lb-ek">1</span></label><input type="range" id="sl-ek" min="-2" max="3" step="0.5" value="1" data-dec="1"></div>
+          <div class="ctl"><label>b = <span id="lb-eb">0</span></label><input type="range" id="sl-eb" min="-4" max="4" step="0.5" value="0" data-dec="1"></div>
+        </div>
+        <div class="legend"><span class="lg" style="--c:#6366f1">f(x) = k·aˣ + b</span><span class="lg dash" style="--c:#ef4444">asíntota y = b</span></div>
+        <p class="hint">Con a &gt; 1 crece; con 0 &lt; a &lt; 1 decrece; con k &lt; 0 se refleja hacia abajo.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGARITMICA -->
+  <div class="card full tipo">
+    <span class="tipo-tag t5">7.5 · Función logarítmica</span>
+    <div class="grid2">
+      <div>
+        <h3>Definición, dominio e imagen</h3>
+        <div class="def"><p class="def-tag">Definición (Cap. 6)</p><p>La función logarítmica se define como <code>f(x) = log_b x</code>, donde <b>b</b> representa la <b>base</b>, que debe ser <b>positiva y distinta de 1</b>.</p></div>
+        <div class="def"><p class="def-tag">Vía la definición de logaritmo</p><p><code>log_b a = c ⟺ bᶜ = a</code>. Como b &gt; 0, elevada a cualquier exponente c da siempre un resultado <b>positivo</b>: por eso el argumento solo toma valores positivos.</p></div>
+        <div class="keyrow">
+          <div class="keybox kb-blue"><b>Dominio</b><br>Dom f = (0 ; +∞): x es el argumento y solo admite reales positivos</div>
+          <div class="keybox kb-green"><b>Imagen</b><br>Im f = ℝ</div>
+          <div class="keybox kb-orange"><b>Asíntota</b><br>Vertical en x = 0 (o x = c si hay desplazamiento)</div>
+        </div>
+        <div class="note"><p><b>Forma desplazada:</b> <code>f(x) = log_b(x − c) + d</code>. El parámetro <b>c</b> provoca desplazamiento horizontal (afecta al argumento) y <b>d</b> desplazamiento vertical. Cambian el dominio, la asíntota, la ordenada al origen y la raíz.</p></div>
+        <p class="mini-res"><b>¿Dónde se usan?</b> Escala sismológica de Richter (energía de terremotos), pH de una sustancia, decibeles de una onda sonora, datación de fósiles (arqueología).</p>
+        <div class="ejemplo"><p class="ej-t">Ecuaciones logarítmicas (Cap. 6)</p><p>Se desconoce el argumento o la base. Para resolverlas: despejar el logaritmo, aplicar la <b>definición</b> (o las <b>propiedades</b> del logaritmo para «juntar» términos) y resolver la ecuación resultante (¡a veces una cuadrática, con fórmula resolvente!). <b>Atención:</b> hay que verificar la solución, porque pueden aparecer valores que violan la condición «argumento &gt; 0».</p></div>
+      </div>
+      <div class="graph-wrap">
+        <canvas id="g-log" class="gcanvas"></canvas>
+        <div class="ctls row">
+          <div class="ctl"><label>b = <span id="lb-lb">2</span></label><input type="range" id="sl-lb" min="1.5" max="4" step="0.25" value="2" data-dec="2"></div>
+          <div class="ctl"><label>c = <span id="lb-lc">0</span></label><input type="range" id="sl-lc" min="-3" max="3" step="0.5" value="0" data-dec="1"></div>
+          <div class="ctl"><label>d = <span id="lb-ld">0</span></label><input type="range" id="sl-ld" min="-4" max="4" step="0.5" value="0" data-dec="1"></div>
+        </div>
+        <div class="legend"><span class="lg" style="--c:#6366f1">f(x) = log_b(x−c) + d</span><span class="lg dash" style="--c:#ef4444">asíntota vertical x = c</span></div>
+        <p class="hint">b &gt; 1: creciente; 0 &lt; b &lt; 1: decreciente. La curva «baja a menos infinito» al acercarse a la asíntota.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGISTICA -->
+  <div class="card full tipo">
+    <span class="tipo-tag t6">7.6 · Función logística</span>
+    <div class="grid2">
+      <div>
+        <h3>Definición y contexto agronómico</h3>
+        <div class="def"><p class="def-tag">Definición (PDF 4.6)</p><p>El <b>crecimiento logístico</b> es uno de los patrones de crecimiento más simples de las poblaciones naturales: se representa con una <b>curva sigmoidea o en forma de S</b>. Su ecuación:</p><p class="formula-box">P(t) = L / (1 + k·e^(−a·t))</p><p>(comparar con la exponencial P(t) = P₀·e^(a·t), válida solo cuando las condiciones son siempre igualmente favorables).</p></div>
+        <div class="def"><p class="def-tag">Las fases de la S</p><p>① Establecimiento inicial: crecimiento <b>lento</b> · ② aceleración <b>rápida</b> · ③④ al acercarse a la <b>capacidad de carga</b> del ambiente, la tasa de crecimiento se hace más lenta · ⑤ se <b>estabiliza</b> (con posibles fluctuaciones alrededor de la capacidad de carga).</p></div>
+        <div class="note"><p><b>Capacidad de carga (K):</b> el tamaño de población en el cual el crecimiento se detiene: la cantidad de individuos que el <b>ambiente es capaz de soportar</b>. Depende de la interrelación de factores como alimento y espacio (para un herbívoro, p. ej., la cantidad de gramíneas disponibles). Cuando la población crece, la tasa disminuye hasta hacerse cero justo en K.</p></div>
+        <p class="mini-res"><b>Con la logística se modelan:</b> crecimiento poblacional con recursos limitados · ventas de un producto con techo · tiempo de respuesta a medicamentos · población de animales en una isla · bacterias en una caja de Petri · propagación de epidemias y difusión en redes sociales.</p>
+        <div class="ejemplo"><p class="ej-t">Ejemplo del PDF: el embrión</p><p>El óvulo fecundado se divide: 1, 2, 4, 8, 16… (¡exponencial!). Pero el feto solo puede crecer hasta el tamaño que el útero soporta: otros factores frenan el incremento, la tasa disminuye, y al llegar a la madurez el crecimiento se detiene. Eso es <b>crecimiento logístico</b>.</p></div>
+        <div class="ejemplo"><p class="ej-t">Ejemplo del PDF: Estornino Pinto (Sturnus vulgaris)</p><p>Se sueltan 1000 aves en una isla con capacidad para 1.000.000; cada día la población se multiplica por e^0,02. Función logística: <code>f(t) = 1.000.000 / (1 + 999·e^(−0,02t))</code>. Para t &lt; 100 es casi idéntica a la exponencial f(t) = 1000·e^(0,02t), pero mientras la exponencial explota (t=400: ≈ 2.980.958), la logística se aplaca bajo el millón (t=400: ≈ 748.992).</p></div>
+      </div>
+      <div class="graph-wrap">
+        <canvas id="g-logi" class="gcanvas"></canvas>
+        <div class="ctls row">
+          <div class="ctl"><label>L = <span id="lb-gL">100</span></label><input type="range" id="sl-gL" min="20" max="150" step="5" value="100" data-dec="0"></div>
+          <div class="ctl"><label>a = <span id="lb-ga">0.05</span></label><input type="range" id="sl-ga" min="0.01" max="0.15" step="0.005" value="0.05" data-dec="3"></div>
+          <div class="ctl"><label>k = <span id="lb-gk">9</span></label><input type="range" id="sl-gk" min="1" max="99" step="2" value="9" data-dec="0"></div>
+        </div>
+        <div class="legend"><span class="lg" style="--c:#6366f1">P(t) = L/(1+k·e^(−a·t))</span><span class="lg dash" style="--c:#ef4444">capacidad de carga y = L</span></div>
+        <p class="hint">Observá la S: arranque lento → tramo empinado → meseta pegada a y = L.</p>
+      </div>
+    </div>
+    <table class="tabla full-t">
+      <tr><th>t (días)</th><th>0</th><th>5</th><th>10</th><th>50</th><th>100</th><th>200</th><th>300</th><th>400</th></tr>
+      <tr><td>Exponencial 1000·e^(0,02t)</td><td>1000</td><td>1105</td><td>1221</td><td>2718</td><td>7389</td><td>54.598</td><td>403.429</td><td>2.980.958</td></tr>
+      <tr><td>Logística 10⁶/(1+999·e^(−0,02t))</td><td>1000</td><td>1105</td><td>1221</td><td>2714</td><td>7342</td><td>51.821</td><td>287.664</td><td>748.992</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 8 · ACTIVIDADES
+============================================================ -->
+<section id="actividades" class="sec alt">
+  <div class="sec-head">
+    <span class="nivel n8">Nivel 8 · Actividad final</span>
+    <h2>8 · Actividades de repaso</h2>
+    <p class="fuente">Actividad 1: cuestionario teórico tomado de los PDFs · Actividad 2: emparejar gráfica con fórmula</p>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="card full" id="quiz-card">
+    <h3>📝 Actividad 1 · Cuestionario teórico (todo sale de los PDFs de la cátedra)</h3>
+    <p class="hint">Elegí una opción por pregunta: te decimos al instante si es correcta, con la justificación y el PDF de origen. Al terminar, mirá tu puntaje.</p>
+    <div id="quiz"></div>
+    <div class="quiz-score" id="quiz-score"></div>
+    <button id="quiz-reset" class="btn-ghost small">🔄 Reiniciar cuestionario</button>
+  </div>
+
+  <!-- MATCH -->
+  <div class="card full" id="match-card">
+    <h3>🎮 Actividad 2 · Emparejá cada gráfica con su fórmula</h3>
+    <p class="hint">Mirá cada gráfico (dibujado con el mismo trazador de toda la página) y elegí de la lista la fórmula que lo genera. Al verificar, las correctas se pintan de verde.</p>
+    <div id="match"></div>
+    <div class="quiz-score" id="match-score"></div>
+    <button id="match-check" class="btn-primary small">✔ Verificar respuestas</button>
+    <button id="match-reset" class="btn-ghost small">🔄 Reiniciar</button>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><b>Campus de estudio · Unidad 4: Funciones</b> — Matemática I, Cátedra de Matemática (Ingeniería Agronómica), Facultad de Agronomía, UNLPam.</p>
+  <p class="mini-res">Elaborado a partir exclusivamente de los materiales de la cátedra: «CLASE UNIDAD 4.1 Funciones generalidades.pdf», «CLASE UNIDAD 4.2 Tipos de Funciones.pdf», «4.1 FUNCIONES definiciones generales.pdf», «Capítulo 4: Funciones y ecuaciones cuadráticas.pdf», «Capítulo 6: Funciones y ecuaciones exponenciales y logarítmicas.pdf», «4.6 Función logística.pdf» y «Rúbrica Matemática I.pdf» (el final valora el proceso: desarrollá paso a paso y justificá teóricamente cada operación, no solo el resultado).</p>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
